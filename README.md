@@ -18,3 +18,16 @@ Site vitrine Boutique Afrique Style - TP travail en équipe Git/GitHub
 - Proposer une vitrine claire pour présenter les produits
 - Faciliter la navigation et la recherche d'articles
 - Apprendre à collaborer avec Git (branches, commits, Pull Requests)
+
+## 👥 Équipe
+
+| Nom | Rôle | Compte GitHub |
+|-----|------|---------------|
+| Gilles | [a completer] | [@Gilles-Cyber](https://github.com/Gilles-Cyber) |
+| Darwing | Rédaction du README | [@darwingnguime-dotcom](https://github.com/darwingnguime-dotcom) |
+|
+
+## 🔗 Liens utiles
+
+- Dépôt GitHub : https://github.com/Gilles-Cyber/boutique-afrique-style
+- Issues : https://github.com/Gilles-Cyber/boutique-afrique-style/issues
