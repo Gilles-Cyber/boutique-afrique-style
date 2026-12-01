@@ -31,3 +31,18 @@ Site vitrine Boutique Afrique Style - TP travail en équipe Git/GitHub
 
 - Dépôt GitHub : https://github.com/Gilles-Cyber/boutique-afrique-style
 - Issues : https://github.com/Gilles-Cyber/boutique-afrique-style/issues
+
+## 💬 Retour d'expérience
+
+### Ce que nous avons appris
+- Travailler avec des branches pour ne pas toucher aux fichiers des autres
+- Écrire des messages de commit clairs au format « type: description »
+- Relire et fusionner le code grâce aux Pull Requests
+
+### Difficultés rencontrées
+- Prise en main de Git et de la ligne de commande
+- Coordination entre les membres de l'équipe
+
+### Ce que nous ferions autrement
+- Mieux répartir les tâches dès le début
+- Communiquer plus régulièrement sur l'avancement
