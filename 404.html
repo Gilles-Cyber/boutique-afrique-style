@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page introuvable — 404</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+  .error-page {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+
+  .error-card {
+    max-width: 540px;
+    width: 100%;
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  }
+
+  .error-code {
+    display: inline-block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #2563eb;
+    background-color: #eff6ff;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 1rem;
+  }
+
+  .error-title {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 0 0 0.75rem;
+    color: #0f172a;
+  }
+
+  .error-message {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0 0 1.75rem;
+    color: #475569;
+  }
+
+  .btn-home {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #2563eb;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+  }
+
+  .btn-home:hover,
+  .btn-home:focus-visible {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+  }
+</style>
+</head>
+<body>
+  <!-- Même menu / en-tête que les autres pages (à aligner sur index.html) -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigation principale">
+      <a class="brand" href="index.html">MonProjet</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- Zone dédiée au contenu 404 (ajoutée à l'étape suivante) -->
+  </main>
+
+  <!-- Même pied de page que les autres pages (à aligner sur index.html) -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; 2026 MonProjet. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>  
